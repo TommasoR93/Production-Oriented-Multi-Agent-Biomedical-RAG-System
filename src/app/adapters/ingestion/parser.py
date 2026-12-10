@@ -1,5 +1,5 @@
 import xml.etree.ElementTree as ET
-from src.app.models.domain import Document
+from app.models.domain import Document
 
 def parser_pubmed(pmids) -> list[Document]:
     """Parsing function for PubMed API articles."""
