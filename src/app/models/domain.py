@@ -9,3 +9,16 @@ class Document(BaseModel):
     publication_year: int | None = Field(description="Year when the article was published")
     doi: str | None = Field(description="Digital object identifier of the article")
     source: str = Field(description="Source of the article")
+
+class Evidence(BaseModel):
+    chunk_id: str = Field(description="Unique ID of the retrieved chunk")
+    pmid: str = Field(description="PubMed identifier of the source article")
+    title: str = Field(description="Title of the scientific articol")
+    text: str = Field(description="Retrieved text of the scinetific article")
+    score: float = Field(description="Retrieval relevance score")
+    source: str = Field(description="Original PubMed source")
+
+
+
+
+    

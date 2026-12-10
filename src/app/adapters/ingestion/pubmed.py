@@ -5,8 +5,8 @@ import requests
 from requests import Session, Response
 from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
-from src.app.exceptions.ingestion import PubMedTimeOutError, PubMedTransportError, PubMedHTTPError
-from src.app.config.settings import PubMedSettings
+from app.exceptions.ingestion import PubMedTimeOutError, PubMedTransportError, PubMedHTTPError
+from app.config.settings import PubMedSettings
 
 logger = logging.getLogger(__name__)
 
